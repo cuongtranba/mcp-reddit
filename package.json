@@ -1,0 +1,40 @@
+{
+  "name": "@cuongtran001/mcp-reddit",
+  "version": "0.1.0",
+  "description": "MCP server for reddit.com, built with mcp-anything. It works through your own logged-in browser session.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cuongtranba/mcp-reddit.git"
+  },
+  "homepage": "https://github.com/cuongtranba/mcp-reddit#readme",
+  "bugs": {
+    "url": "https://github.com/cuongtranba/mcp-reddit/issues"
+  },
+  "type": "module",
+  "bin": {
+    "mcp-reddit": "bin/serve.ts"
+  },
+  "files": [
+    "bin",
+    "manifest.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-anything",
+    "reddit"
+  ],
+  "engines": {
+    "bun": ">=1.4.0"
+  },
+  "scripts": {
+    "check": "bun test",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@cuongtran001/mcp-anything": "^0.2.0"
+  }
+}
