@@ -11,11 +11,16 @@ An MCP server for [reddit.com](https://www.reddit.com/), built with [mcp-anythin
 
 ## Install
 
+Until this package is on npm, run it from GitHub with bun:
+
 ```sh
-bunx @cuongtran001/mcp-reddit install --client claude-code   # or claude-desktop, cursor, print
-bunx @cuongtran001/mcp-reddit login                          # log in once; --from dia|chrome reuses a browser you are signed in to
-bunx @cuongtran001/mcp-reddit eval                           # prove the tools work on your account
+claude mcp add mcp-reddit -- bunx github:cuongtranba/mcp-reddit serve   # Claude Code; other clients: command "bunx", args ["github:cuongtranba/mcp-reddit", "serve"]
+bunx github:cuongtranba/mcp-reddit login                                 # log in once; --from dia|chrome reuses a browser you are signed in to
+bunx github:cuongtranba/mcp-reddit eval                                  # prove the tools work on your account (--writes also posts and cleans up)
+bunx github:cuongtranba/mcp-reddit doctor                                # check agent-browser, Chrome, the keychain and saved state
 ```
+
+Once it is published as `@cuongtran001/mcp-reddit`, `bunx @cuongtran001/mcp-reddit install --client claude-code` (or `claude-desktop`, `cursor`, `print`) adds it for you.
 
 ## Tools
 
