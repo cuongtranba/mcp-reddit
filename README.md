@@ -22,6 +22,17 @@ bunx github:cuongtranba/mcp-reddit doctor                                # check
 
 Once it is published as `@cuongtran001/mcp-reddit`, `bunx @cuongtran001/mcp-reddit install --client claude-code` (or `claude-desktop`, `cursor`, `print`) adds it for you.
 
+### Over HTTP
+
+To run one server that several clients share, serve it over MCP Streamable HTTP (protocol 2026-07-28, older clients too) and sign clients in with OAuth:
+
+```sh
+bunx github:cuongtranba/mcp-reddit serve --http --port 7341
+claude mcp add --transport http mcp-reddit http://127.0.0.1:7341/mcp
+```
+
+The first time a client connects, your browser shows a consent page: type the approval code the server printed, and approve. A client that asked only for `read` is asked again for `write` the first time it posts or deletes. `bunx github:cuongtranba/mcp-reddit clients` lists approved clients; `clients revoke all` ends their access. The server listens on 127.0.0.1 only and refuses web pages from other origins.
+
 ## Tools
 
 | Tool | Effect | What it does |
