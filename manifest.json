@@ -3,7 +3,7 @@
   "site": {
     "id": "reddit",
     "name": "Reddit",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "origins": [
       "https://www.reddit.com"
     ],
@@ -368,8 +368,7 @@
             {
               "wait": {
                 "target": {
-                  "role": "textbox",
-                  "name": "Title"
+                  "css": "post-composer-title[name='title']"
                 },
                 "timeoutMs": 20000
               }
@@ -377,35 +376,36 @@
             {
               "fill": {
                 "target": {
-                  "role": "textbox",
-                  "name": "Title"
+                  "css": "post-composer-title[name='title']"
+                },
+                "value": ""
+              }
+            },
+            {
+              "type": {
+                "target": {
+                  "css": "post-composer-title[name='title']"
                 },
                 "value": "{{title}}"
               }
             },
             {
               "click": {
-                "role": "textbox",
-                "name": "Post body text field"
+                "css": "div[name='body']"
               }
-            },
-            {
-              "press": "Meta+a"
-            },
-            {
-              "press": "Backspace"
-            },
-            {
-              "press": "Control+a"
-            },
-            {
-              "press": "Backspace"
             },
             {
               "fill": {
                 "target": {
-                  "role": "textbox",
-                  "name": "Post body text field"
+                  "css": "div[name='body']"
+                },
+                "value": ""
+              }
+            },
+            {
+              "type": {
+                "target": {
+                  "css": "div[name='body']"
                 },
                 "value": "{{body}}"
               }
@@ -417,9 +417,7 @@
             },
             {
               "click": {
-                "role": "button",
-                "name": "Post",
-                "exact": true
+                "css": "r-post-form-submit-button#submit-post-button"
               },
               "submits": true
             },
@@ -550,27 +548,21 @@
             },
             {
               "click": {
-                "role": "textbox",
-                "name": "Join the conversation"
+                "css": "comment-composer-host div[name='body']"
               }
-            },
-            {
-              "press": "Meta+a"
-            },
-            {
-              "press": "Backspace"
-            },
-            {
-              "press": "Control+a"
-            },
-            {
-              "press": "Backspace"
             },
             {
               "fill": {
                 "target": {
-                  "role": "textbox",
-                  "name": "Join the conversation"
+                  "css": "comment-composer-host div[name='body']"
+                },
+                "value": ""
+              }
+            },
+            {
+              "type": {
+                "target": {
+                  "css": "comment-composer-host div[name='body']"
                 },
                 "value": "{{text}}"
               }
